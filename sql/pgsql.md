@@ -1,10 +1,3 @@
-createdb mydatabase
-psql -U postgres -d mydatabase -f dump_file.sql
-
-
-
-
-
 ## Основные виды JOIN
 - `INNER JOIN`
 - `LEFT JOIN (LEFT OUTER JOIN)`
@@ -22,6 +15,7 @@ psql -U postgres -d mydatabase -f dump_file.sql
 - `EXCEPT`         | строки из 1-го, отсутствующие во 2-ом
 - `EXCEPT ALL`     |
 
+ALL - не удаляет дубликаты
 
 ## Операторы для работы с массивом и списком данных
 - `ALL`  | Проверяет, выполняется ли условие для всех значение в наборе
