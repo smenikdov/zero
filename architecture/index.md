@@ -21,6 +21,7 @@
 - [Onion Architecture](styles/onion.md) — Луковая архитектура
 - [Clean Architecture](styles/clean.md) — Чистая архитектура
 - [Hexagonal Architecture](styles/hexagonal.md) — Гексагональная (Ports & Adapters)
+- [Microkernel Architecture](styles/microkernel.md) — Микроядерная архитектура
 
 #### Топология системы
 - [Multitier Architecture](systems/topology/multitier.md) — Многоуровневая архитектура
